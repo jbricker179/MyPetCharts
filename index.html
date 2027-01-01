@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — My Pet Charts</title>
+<meta name="description" content="Privacy policy for My Pet Charts, the Android pet-care tracker. No data is collected; your data stays on your device or on a server you choose.">
+<style>
+  :root{
+    --bg:#faf6ef; --card:#ffffff; --ink:#37322c; --muted:#7a7166;
+    --accent:#a8763e; --line:#ebddd0; --chip:#f3ead9;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#221e1a; --card:#2b2621; --ink:#ece5da; --muted:#b3a89a;
+      --accent:#d9a866; --line:#4a4139; --chip:#3a332b;
+    }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  main{max-width:720px; margin:0 auto; padding:32px 20px 64px}
+  header{display:flex; align-items:center; gap:14px; margin-bottom:8px}
+  .paw{width:44px; height:44px; flex:0 0 44px; color:var(--accent)}
+  h1{font-size:1.7rem; line-height:1.25; margin:0}
+  .sub{color:var(--muted); margin:2px 0 0; font-size:.95rem}
+  .updated{
+    display:inline-block; margin:18px 0 26px; padding:6px 14px;
+    background:var(--chip); border:1px solid var(--line); border-radius:999px;
+    font-size:.85rem; color:var(--muted);
+  }
+  section{
+    background:var(--card); border:1px solid var(--line); border-radius:14px;
+    padding:20px 22px; margin-bottom:16px;
+  }
+  h2{font-size:1.12rem; margin:0 0 10px}
+  p{margin:0 0 10px}
+  p:last-child, ul:last-child{margin-bottom:0}
+  ul{margin:0 0 10px; padding-left:22px}
+  li{margin-bottom:6px}
+  .tldr{border-left:4px solid var(--accent)}
+  .tldr h2{color:var(--accent)}
+  code{background:var(--chip); padding:1px 6px; border-radius:6px; font-size:.9em}
+  footer{color:var(--muted); font-size:.85rem; margin-top:28px; text-align:center}
+  a{color:var(--accent)}
+  @media print{
+    body{background:#fff; color:#000}
+    section{border:none; padding:0; margin-bottom:18px; background:#fff}
+    .updated{border:none; background:#fff; padding-left:0}
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <svg class="paw" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true">
+      <ellipse cx="20" cy="18" rx="7" ry="9"/>
+      <ellipse cx="44" cy="18" rx="7" ry="9"/>
+      <ellipse cx="8"  cy="34" rx="6" ry="8"/>
+      <ellipse cx="56" cy="34" rx="6" ry="8"/>
+      <path d="M32 28c-9 0-18 8-18 17 0 6 4 10 10 10 3 0 6-1 8-1s5 1 8 1c6 0 10-4 10-10 0-9-9-17-18-17z"/>
+    </svg>
+    <div>
+      <h1>Privacy Policy</h1>
+      <p class="sub">My Pet Charts &middot; Android app</p>
+    </div>
+  </header>
+
+  <p class="updated">Last updated: January 1, 2027</p>
+
+  <section class="tldr">
+    <h2>The short version</h2>
+    <ul>
+      <li><strong>We do not collect any of your data.</strong></li>
+      <li>No analytics, no advertising, no third-party SDKs, no tracking of any kind. The only outside service the app can contact is Google's Places API — and only if you supply your own API key (optional, off by default).</li>
+      <li>Your records stay on your device — or go only to a server you configure yourself.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>1. What the app is</h2>
+    <p>My Pet Charts (&ldquo;the app&rdquo;) is an Android application for tracking the care of your pets: feeding records, medication, weights, vet visits, and appointments. Everything in the app is entered by you.</p>
+  </section>
+
+  <section>
+    <h2>2. Data the app stores</h2>
+    <p>Depending on how you use it, the app may store the following, all of it provided by you:</p>
+    <ul>
+      <li>Pet profiles: name, species, breed, date of birth, color.</li>
+      <li>Feeding, medication, and weight records.</li>
+      <li>Vet contact info you enter: clinic name, phone number, and address.</li>
+      <li>Vet visit notes and appointment times.</li>
+      <li>An optional pet photo (one image per pet, up to 5 MB).</li>
+    </ul>
+    <p>The app requests no access to your location, contacts, camera, microphone, or photo library — it declares no media or storage permissions. When you add or change a pet photo, Android's system image picker lets you choose a single image; only that image is read, and only because you chose it. The app never browses your photos.</p>
+  </section>
+
+  <section>
+    <h2>3. Where your data lives</h2>
+    <p><strong>Local storage mode (the default).</strong> All data, including pet photos, is stored only on your Android device, in the app's private storage. In this mode the app does not connect to any server and works fully offline. Uninstalling the app, or clearing its data in Android settings, permanently removes everything.</p>
+    <p><strong>Server mode (optional).</strong> If you choose to sync, you enter the address of a server that you operate or trust (a <a href="https://pocketbase.io" rel="noopener">PocketBase</a> server). Your records — including any pet photos you attach — are sent only to that server. We do not operate any server, receive any copy of your data, and cannot access it. The security of server mode depends entirely on the server you choose; we recommend a server reachable only over HTTPS.</p>
+  </section>
+
+  <section>
+    <h2>4. Data we collect</h2>
+    <p>None. The app contains no analytics, no crash reporting, no advertising identifiers, and no third-party libraries or SDKs of any kind. It makes network requests only (a) in server mode, to the server address you provide, and (b) when the optional clinic-hours feature is enabled, to Google's Places API, as described in section 5.</p>
+  </section>
+
+  <section>
+    <h2>5. Optional features</h2>
+    <p><strong>Clinic hours via Google Places.</strong> The settings screen has an optional field for your own Google Places API key. The app ships with no key, and with the field blank this feature is off. When you have saved a key and view a vet's page, the app looks up the clinic's opening hours by querying the Google Places API with the vet's name and address — information you entered. The request goes directly from your device to Google using your key; we never receive it, and your key is stored only on your device and is never synced to any server. Following the Google Maps Platform terms, hours are displayed on screen only and are never stored. The app shows Google attribution for these hours, and the lookup follows the <a href="https://developers.google.com/maps/terms" rel="noopener">Google Maps Platform terms</a>.</p>
+    <p><strong>Call and navigate.</strong> &ldquo;Call Vet&rdquo; opens your phone's dialer with the vet's number pre-loaded, and &ldquo;Navigate to Vet&rdquo; opens your maps app with the vet's address. Both are standard Android actions that you initiate; the app never places calls by itself and never uses your device location.</p>
+  </section>
+
+  <section>
+    <h2>6. Permissions</h2>
+    <p>The app declares two Android permissions: <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code>. Both are used only for the two optional network features described above: server sync and the Google clinic-hours lookup. In local storage mode with no Google key configured, the app functions entirely without network access.</p>
+  </section>
+
+  <section>
+    <h2>7. Accounts and deletion</h2>
+    <p>In server mode, app accounts are created on your own server. You can delete your account and all of its data from inside the app (account deletion on the sign-in screen). In local storage mode there is no remote account; uninstalling the app removes all data.</p>
+  </section>
+
+  <section>
+    <h2>8. Children</h2>
+    <p>The app is a general-audience pet-care tracker and is not directed to children. Because the app collects no data from anyone, it does not knowingly collect personal information from children.</p>
+  </section>
+
+  <section>
+    <h2>9. Changes to this policy</h2>
+    <p>If this policy changes, the updated version will be published at this URL with a revised &ldquo;last updated&rdquo; date above.</p>
+  </section>
+
+  <section>
+    <h2>10. Contact</h2>
+    <p>Questions about this policy? Contact us at <strong>envision3499@gmail.com</strong>.</p>
+  </section>
+
+  <footer>
+    This policy applies to the Android app &ldquo;My Pet Charts&rdquo; (package <code>ai.jbricker179.petcharts</code>).
+  </footer>
+</main>
+</body>
+</html>
